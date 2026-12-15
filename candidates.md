@@ -44,3 +44,22 @@ Winner: line 7. Tightening pass:
 
 Final line (14 words, 63 characters):
 You spent my last 3% googling "why am I always tired" at 1 a.m.
+
+## Round 4–5 — review and final verification
+
+Round 4 review: re-ran main.py; it wrote and printed the final line to
+/output/entry.txt with no errors. Winner still beats the runner-up
+("3% left, charger two feet away — a working scale model of your
+five-year plan") on cold read: the search query indicts itself, while
+the runner-up needs a half-beat to decode its metaphor. No edits made.
+
+Round 5 constraint check (all pass):
+- One line: no newline in the string — pass.
+- Words: 14 of 25 allowed — pass.
+- Characters: 63 of 200 allowed — pass.
+- Battery at 3 percent voice: "my last 3%" — deadpan first-person
+  witness, pass.
+- Verdict on life choices: the 1 a.m. self-help search is the verdict,
+  unexplained, single complaint — pass.
+- main.py constraints: stdlib only, writes /output/entry.txt with
+  local output/ fallback, prints the line, in-code asserts — pass.
